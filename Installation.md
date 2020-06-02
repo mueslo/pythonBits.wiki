@@ -1,4 +1,6 @@
-1. Install WSL2. Follow the instructions at [Windows Subsystem for Linux Installation Guide for Windows 10.](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+These installation instructions were tested on Ubuntu running under WSL2.  They should work the same under a standalone Ubuntu install.
+
+1. (Optional) Install WSL2. Follow the instructions at [Windows Subsystem for Linux Installation Guide for Windows 10.](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 
 2. After installing Ubuntu, launch it, setup a username and password then execute:
 
